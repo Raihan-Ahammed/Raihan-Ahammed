@@ -10,8 +10,8 @@ Backend engineer in Bengaluru, India. I build web applications and backend syste
 - Quality and security: SonarQube, SAST, DAST, container vulnerability remediation, unit testing
 
 ## Selected work
-See my portfolio: https://raihan-portfolio-vj0.pages.dev/
-See my portfolio: https://raihan-ahammed.github.io
+- Website: https://raihan-portfolio-vj0.pages.dev/
+- See my portfolio: https://raihan-ahammed.github.io
 
 ## Connect
 LinkedIn: https://www.linkedin.com/in/raihan-ahammed-vp
